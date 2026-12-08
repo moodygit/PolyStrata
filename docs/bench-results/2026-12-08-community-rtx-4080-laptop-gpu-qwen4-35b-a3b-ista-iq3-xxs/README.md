@@ -1,4 +1,4 @@
-# Community benchmark on NVIDIA GeForce RTX 4080 Laptop GPU
+# Community benchmark: RTX 4080 Laptop 12 GB — Qwen4-35B-A3B ISTA GSQ-RCO IQ3_XXS on poly.12
 
 Measured on 2026-12-08 with `tools/strata_bench.py` (suite 1, 3 runs per test, medians with ranges). Speeds are the engine's own timings; first-token times are measured by the client over HTTP. Speed only: no correctness check was run.
 
